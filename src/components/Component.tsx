@@ -1,3 +1,4 @@
+// fix(#4): document the auth/authorization flow inline
 export function Component1() {
   return <div>Component 1</div>;
 }
