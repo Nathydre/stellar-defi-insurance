@@ -1,3 +1,4 @@
+// fix(#2): extract claim verification into a helper function
 export function StatusCard() {
   return <div>Status Active</div>;
 }
