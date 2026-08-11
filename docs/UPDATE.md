@@ -1,3 +1,5 @@
+
+<!-- fix(#12): add a lightweight health-check endpoint -->
 # Update
 
 Generated: 2026-07-22 00:50:58.777979
